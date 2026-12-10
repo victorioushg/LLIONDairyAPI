@@ -1,0 +1,16 @@
+@host = https://localhost:7285
+
+### Health (anonymous)
+GET {{host}}/api/HealthCheck
+
+### LlionPlus bridge status (requires JWT)
+GET {{host}}/api/LlionPlus/status
+Authorization: Bearer {{token}}
+
+### Sectors
+GET {{host}}/api/Sectors/1/0
+Authorization: Bearer {{token}}
+
+### Animals
+GET {{host}}/api/Animals/1/0
+Authorization: Bearer {{token}}
